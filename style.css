@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #6366f1, #3b82f6, #0ea5e9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-box {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    padding: 60px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+.hero h1 {
+    font-size: 56px;
+    background: linear-gradient(to right, #fff, #e0e7ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero h3 {
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.hero p {
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    padding: 14px 32px;
+    background: white;
+    color: #2563eb;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #e0e7ff;
+}
+
+/* SECTIONS */
+.section {
+    padding: 90px 12%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.desc {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* SKILLS */
+.soft-bg {
+    background: #eef2ff;
+}
+
+.skill-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.skill-box span {
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #6366f1, #3b82f6);
+    color: white;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.project {
+    background: rgba(255,255,255,0.9);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.project:hover {
+    transform: translateY(-12px) scale(1.02);
+}
+
+.project h3 {
+    margin-bottom: 12px;
+}
+
+.project a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* CONTACT */
+.dark {
+    background: #111827;
+    color: white;
+}
+
+.light {
+    opacity: 0.85;
+}
+
+/* FOOTER */
+footer {
+    background: #0f172a;
+    color: #9ca3af;
+    padding: 25px;
+    text-align: center;
+}
